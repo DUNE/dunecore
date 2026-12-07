@@ -325,6 +325,20 @@ end_qualifier_list
 ####################################
 ####################################
 
+########################################################################
+# Geant4 HP data sets for the DUNE solar simulations (local, not for upstream: hard-coded paths).
+# Placed in the table after setupRequired(larsoft ...), so they override the g4neutron / g4tendl
+# data sets that geant4 requires.
+#  - neutrons: ENDF/B-VIII.1 translation (cvmfs g4ndl v4_7_1; has 36Ar/38Ar, unlike G4NDL 4.7.1)
+#  - charged particles: G4TENDL 1.4 (official 2021 build) with alpha + 40Ar replaced by the CIEMAT exclusive-channel
+#    TENDL-2025 data (private, not for distribution; built by analysis/g4tendl/make_ciemat_g4tendl.py).
+#    F02 carries (a,g) + 44Ca residual: needs services.PhysicsList.enableParticleHPCorrelatedSampling: true
+table_fragment_begin
+    envSet(G4NEUTRONHPDATA, /cvmfs/larsoft.opensciencegrid.org/products/g4ndl/v4_7_1/ENDF-B-VIII.1)
+    envSet(NeutronHPCrossSections, /cvmfs/larsoft.opensciencegrid.org/products/g4ndl/v4_7_1/ENDF-B-VIII.1)
+    envSet(G4PARTICLEHPDATA, /cvmfs/dune.osgstorage.org/pnfs/fnal.gov/usr/dune/persistent/stash/LowEnergyTweaks/g4tendl/G4TENDL1.4-TENDL2025Ar40a)
+table_fragment_end
+
 ####################################
 # Backmatter.
 #
