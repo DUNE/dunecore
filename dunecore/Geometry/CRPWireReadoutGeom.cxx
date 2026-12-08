@@ -1085,7 +1085,7 @@ geo::CRPWireReadoutGeom::findOpChannelInfo(unsigned int opChannel) const
 // ----------------------------------------------------------------------------
 void geo::CRPWireReadoutGeom::buildDefaultOpDetMapping(fhicl::ParameterSet const& p, GeometryCore const* geom)
 {
-  unsigned int const channelsPerOpDet = p.get<unsigned int>("ChannelsPerOpDet", 2);
+  unsigned int const channelsPerOpDet = p.get<unsigned int>("ChannelsPerOpDet");
   if ((channelsPerOpDet == 0) || (channelsPerOpDet > kOpChannelStride)) {
     throw cet::exception(fLogCategory)
       << "ChannelsPerOpDet = " << channelsPerOpDet << " is not supported: OpChannels are numbered "
@@ -1099,6 +1099,7 @@ void geo::CRPWireReadoutGeom::buildDefaultOpDetMapping(fhicl::ParameterSet const
 
   for (unsigned int opDet = 0; opDet < nOpDets; ++opDet) {
     std::vector<unsigned int>& opChannels = fOpDetToOpChannels[opDet];
+    //The same numbering logic is used in WireReadoutCRUGeom.cxx. If changes are to be implemented here, please also modify the CRU file.
     for (unsigned int hwChannel = 0; hwChannel < channelsPerOpDet; ++hwChannel) {
       unsigned int const opChannel = kOpChannelStride * opDet + hwChannel;
       opChannels.push_back(opChannel);
