@@ -95,7 +95,7 @@ find_package( dunedetdataformats REQUIRED EXPORT )
 find_package( PostgreSQL 9.1.5 REQUIRED )
 find_package( FFTW3 REQUIRED EXPORT )
 find_package(  SQLite3 REQUIRED )
-find_package( nlohmann_json REQUIRED )
+find_package( nlohmann_json REQUIRED EXPORT )
 find_package( HDF5 REQUIRED)
 find_package( HighFive REQUIRED )
 # Define an export set for tool support to enable simpler per-tool build
