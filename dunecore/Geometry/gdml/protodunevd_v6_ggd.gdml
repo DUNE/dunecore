@@ -1,9 +1,7 @@
-<?xml version="1.0" encoding="UTF-8" ?>
-<gdml_simple_extension xmlns:gdml_simple_extension="http://www.example.org"
-                       xmlns:xs="http://www.w3.org/2001/XMLSchema-instance"
-                       xs:noNamespaceSchemaLocation="RefactoredGDMLSchema/SimpleExtension.xsd">
+<?xml version="1.0" encoding="ASCII"?>
+<gdml xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://service-spi.web.cern.ch/service-spi/app/releases/GDML/schema/gdml.xsd">
   <define>
-    <rotation unit="degree" name="rBeamW3" x="0" y="-45.2594803759" z="82.30000000000001"/>
+    <rotation unit="degree" name="rBeamW3" x="0" y="-45.2594803759" z="82.3"/>
     <rotation unit="degree" name="rBeamWRev3" x="-45" y="5.461141035196811" z="-84.56349837886518"/>
     <rotation unit="degree" name="rBeamPlII3" x="-45" y="5.461141035196811" z="-84.56349837886518"/>
     <position unit="cm" name="posBeamPlIINi" x="0" y="0" z="0"/>
@@ -4230,8 +4228,8 @@
     <position unit="cm" name="posBotTPC_6" x="-192.28" y="84.55" z="74.54999999999997"/>
     <position unit="cm" name="posTopTPC_7" x="152.28" y="252.45" z="74.54999999999997"/>
     <position unit="cm" name="posBotTPC_7" x="-192.28" y="252.45" z="74.54999999999997"/>
-    <position unit="cm" name="posBWFoPa" x="233.65658250944043" y="467.4" z="-467.4"/>
-    <position unit="cm" name="posBWStPl" x="239.13239734767615" y="507.9" z="-507.9"/>
+    <position unit="cm" name="posBWFoPa" x="138.2565825094403" y="467.4" z="-467.4"/>
+    <position unit="cm" name="posBWStPl" x="143.73239734767606" y="507.9" z="-507.9"/>
     <position unit="cm" name="posCRTPaddleSensitive_top_0" x="49.7" y="0.0" z="0.0"/>
     <position unit="cm" name="posCRTPaddleSensitive_top_1" x="35.5" y="0.0" z="0.0"/>
     <position unit="cm" name="posCRTPaddleSensitive_top_2" x="21.3" y="0.0" z="0.0"/>
@@ -4248,12 +4246,12 @@
     <position unit="cm" name="posCRTPaddleSensitive_bottom_5" x="-21.3" y="0.0" z="0.0"/>
     <position unit="cm" name="posCRTPaddleSensitive_bottom_6" x="-35.5" y="0.0" z="0.0"/>
     <position unit="cm" name="posCRTPaddleSensitive_bottom_7" x="-49.7" y="0.0" z="0.0"/>
-    <position unit="cm" name="posBeamWinFoam" x="135.32280686017208" y="457.7013273265373" z="-457.7013273265373"/>
-    <position unit="cm" name="posBeamWinGlassWool" x="138.27309657693934" y="479.52214067740874" z="-479.52214067740874"/>
-    <position unit="cm" name="posBeamPipe" x="181.57573596820075" y="799.7953688918119" z="-799.7953688918119"/>
-    <position unit="cm" name="posBeamPlII" x="114.36892184940544" y="302.7230513975666" z="-302.72305139756656"/>
-    <position unit="cm" name="posBeamPlugUSCap" x="132.79753660359285" y="439.0240256987833" z="-439.0240256987833"/>
-    <position unit="cm" name="posBeamPlugDSCap" x="95.94030709521807" y="166.42207709635" z="-166.42207709634994"/>
+    <position unit="cm" name="posBeamWinFoam" x="135.322806860172" y="445.7013273265373" z="-445.7013273265373"/>
+    <position unit="cm" name="posBeamWinGlassWool" x="138.27309657693925" y="467.52214067740874" z="-467.52214067740874"/>
+    <position unit="cm" name="posBeamPipe" x="181.57573596820075" y="787.7953688918119" z="-787.7953688918119"/>
+    <position unit="cm" name="posBeamPlII" x="115.18015367729207" y="296.7230513975666" z="-296.72305139756656"/>
+    <position unit="cm" name="posBeamPlugUSCap" x="132.79753660359273" y="427.0240256987833" z="-427.0240256987833"/>
+    <position unit="cm" name="posBeamPlugDSCap" x="97.56277075099143" y="166.42207709635" z="-166.42207709634994"/>
     <position unit="cm" name="posSteelSupport_Top" x="0" y="539.6" z="0"/>
     <rotation unit="degree" name="rotSteelSupport_Top" x="90" y="0" z="0"/>
     <position unit="cm" name="posSteelSupport_Bottom" x="0" y="-539.6" z="0"/>
@@ -4488,8 +4486,8 @@
     <cutTube name="BeamWindowStPlate" lunit="cm" aunit="radian" rmin="0.0" rmax="12.5" z="1.421661984570891" startphi="0.0" deltaphi="6.283185307179586" lowX="-0.7103018548340403" lowY="0.0" lowZ="-0.7038972048668201" highX="0.7103018548340402" highY="0.0" highZ="0.7038972048668202"/>
     <cutTube name="BeamWindowFoamRem" lunit="cm" aunit="radian" rmin="0.0" rmax="12.5" z="113.6539587656713" startphi="0.0" deltaphi="6.283185307179586" lowX="-0.7103018548340403" lowY="0.0" lowZ="-0.7038972048668201" highX="0.7103018548340402" highY="0.0" highZ="0.7038972048668202"/>
     <cutTube name="BeamWindowStSu" lunit="cm" aunit="radian" rmin="0.0" rmax="12.5" z="0.001" startphi="0.0" deltaphi="6.283185307179586" lowX="-0.7103018548340403" lowY="0.0" lowZ="-0.7038972048668201" highX="0.7103018548340402" highY="0.0" highZ="0.7038972048668202"/>
-    <cutTube name="BeamPlIIIn" lunit="cm" aunit="radian" rmin="0.0" rmax="12.7" z="386.7752252994251" startphi="0.0" deltaphi="6.283185307179586" lowX="-0.7103018548340403" lowY="0.0" lowZ="-0.7038972048668201" highX="0.7103018548340402" highY="0.0" highZ="0.7038972048668202"/>
-    <cutTube name="BeamPlIIOut" lunit="cm" aunit="radian" rmin="0.0" rmax="13.97" z="386.7752252994251" startphi="0.0" deltaphi="6.283185307179586" lowX="-0.7103018548340403" lowY="0.0" lowZ="-0.7038972048668201" highX="0.7103018548340402" highY="0.0" highZ="0.7038972048668202"/>
+    <cutTube name="BeamPlIIIn" lunit="cm" aunit="radian" rmin="0.0" rmax="12.7" z="369.7272814845744" startphi="0.0" deltaphi="6.283185307179586" lowX="-0.7103018548340403" lowY="0.0" lowZ="-0.7038972048668201" highX="0.7103018548340402" highY="0.0" highZ="0.7038972048668202"/>
+    <cutTube name="BeamPlIIOut" lunit="cm" aunit="radian" rmin="0.0" rmax="13.97" z="369.7272814845744" startphi="0.0" deltaphi="6.283185307179586" lowX="-0.7103018548340403" lowY="0.0" lowZ="-0.7038972048668201" highX="0.7103018548340402" highY="0.0" highZ="0.7038972048668202"/>
     <cutTube name="BeamPlIICap" lunit="cm" aunit="radian" rmin="0.0" rmax="13.97" z="0.5" startphi="0.0" deltaphi="6.283185307179586" lowX="-0.7103018548340403" lowY="0.0" lowZ="-0.7038972048668201" highX="0.7103018548340402" highY="0.0" highZ="0.7038972048668202"/>
     <box name="boxcentralBar" lunit="cm" x="158.2" y="13.6" z="27.4"/>
     <box name="boxcentralHole" lunit="cm" x="158.2" y="6.425" z="24.96"/>
@@ -5805,7 +5803,7 @@
     <tube name="CRMWireV55_0" lunit="cm" aunit="radian" rmin="0.0" rmax="0.01" z="98.78485579530883" startphi="0.0" deltaphi="6.283185307179586"/>
     <tube name="CRMWireV56_0" lunit="cm" aunit="radian" rmin="0.0" rmax="0.01" z="100.55154761902902" startphi="0.0" deltaphi="6.283185307179586"/>
     <tube name="CRMWireV57_0" lunit="cm" aunit="radian" rmin="0.0" rmax="0.01" z="102.31823944274926" startphi="0.0" deltaphi="6.283185307179586"/>
-    <tube name="CRMWireV58_0" lunit="cm" aunit="radian" rmin="0.0" rmax="0.01" z="104.08493126646948" startphi="0.0" deltaphi="6.283185307179586"/>
+    <tube name="CRMWireV58_0" lunit="cm" aunit="radian" rmin="0.0" rmax="0.01" z="104.0849312664695" startphi="0.0" deltaphi="6.283185307179586"/>
     <tube name="CRMWireV59_0" lunit="cm" aunit="radian" rmin="0.0" rmax="0.01" z="105.85162309018975" startphi="0.0" deltaphi="6.283185307179586"/>
     <tube name="CRMWireV60_0" lunit="cm" aunit="radian" rmin="0.0" rmax="0.01" z="107.61831491390997" startphi="0.0" deltaphi="6.283185307179586"/>
     <tube name="CRMWireV61_0" lunit="cm" aunit="radian" rmin="0.0" rmax="0.01" z="109.3850067376302" startphi="0.0" deltaphi="6.283185307179586"/>
@@ -6094,7 +6092,7 @@
     <tube name="CRMWireU55_1" lunit="cm" aunit="radian" rmin="0.0" rmax="0.01" z="98.7848557953088" startphi="0.0" deltaphi="6.283185307179586"/>
     <tube name="CRMWireU56_1" lunit="cm" aunit="radian" rmin="0.0" rmax="0.01" z="100.55154761902902" startphi="0.0" deltaphi="6.283185307179586"/>
     <tube name="CRMWireU57_1" lunit="cm" aunit="radian" rmin="0.0" rmax="0.01" z="102.31823944274926" startphi="0.0" deltaphi="6.283185307179586"/>
-    <tube name="CRMWireU58_1" lunit="cm" aunit="radian" rmin="0.0" rmax="0.01" z="104.08493126646948" startphi="0.0" deltaphi="6.283185307179586"/>
+    <tube name="CRMWireU58_1" lunit="cm" aunit="radian" rmin="0.0" rmax="0.01" z="104.0849312664695" startphi="0.0" deltaphi="6.283185307179586"/>
     <tube name="CRMWireU59_1" lunit="cm" aunit="radian" rmin="0.0" rmax="0.01" z="105.85162309018975" startphi="0.0" deltaphi="6.283185307179586"/>
     <tube name="CRMWireU60_1" lunit="cm" aunit="radian" rmin="0.0" rmax="0.01" z="107.61831491390997" startphi="0.0" deltaphi="6.283185307179586"/>
     <tube name="CRMWireU61_1" lunit="cm" aunit="radian" rmin="0.0" rmax="0.01" z="109.3850067376302" startphi="0.0" deltaphi="6.283185307179586"/>
@@ -6669,7 +6667,7 @@
     <tube name="CRMWireU55_2" lunit="cm" aunit="radian" rmin="0.0" rmax="0.01" z="98.7848557953088" startphi="0.0" deltaphi="6.283185307179586"/>
     <tube name="CRMWireU56_2" lunit="cm" aunit="radian" rmin="0.0" rmax="0.01" z="100.55154761902902" startphi="0.0" deltaphi="6.283185307179586"/>
     <tube name="CRMWireU57_2" lunit="cm" aunit="radian" rmin="0.0" rmax="0.01" z="102.31823944274926" startphi="0.0" deltaphi="6.283185307179586"/>
-    <tube name="CRMWireU58_2" lunit="cm" aunit="radian" rmin="0.0" rmax="0.01" z="104.08493126646948" startphi="0.0" deltaphi="6.283185307179586"/>
+    <tube name="CRMWireU58_2" lunit="cm" aunit="radian" rmin="0.0" rmax="0.01" z="104.0849312664695" startphi="0.0" deltaphi="6.283185307179586"/>
     <tube name="CRMWireU59_2" lunit="cm" aunit="radian" rmin="0.0" rmax="0.01" z="105.85162309018975" startphi="0.0" deltaphi="6.283185307179586"/>
     <tube name="CRMWireU60_2" lunit="cm" aunit="radian" rmin="0.0" rmax="0.01" z="107.61831491390997" startphi="0.0" deltaphi="6.283185307179586"/>
     <tube name="CRMWireU61_2" lunit="cm" aunit="radian" rmin="0.0" rmax="0.01" z="109.3850067376302" startphi="0.0" deltaphi="6.283185307179586"/>
@@ -7530,7 +7528,7 @@
     <tube name="CRMWireV55_3" lunit="cm" aunit="radian" rmin="0.0" rmax="0.01" z="98.78485579530883" startphi="0.0" deltaphi="6.283185307179586"/>
     <tube name="CRMWireV56_3" lunit="cm" aunit="radian" rmin="0.0" rmax="0.01" z="100.55154761902902" startphi="0.0" deltaphi="6.283185307179586"/>
     <tube name="CRMWireV57_3" lunit="cm" aunit="radian" rmin="0.0" rmax="0.01" z="102.31823944274926" startphi="0.0" deltaphi="6.283185307179586"/>
-    <tube name="CRMWireV58_3" lunit="cm" aunit="radian" rmin="0.0" rmax="0.01" z="104.08493126646948" startphi="0.0" deltaphi="6.283185307179586"/>
+    <tube name="CRMWireV58_3" lunit="cm" aunit="radian" rmin="0.0" rmax="0.01" z="104.0849312664695" startphi="0.0" deltaphi="6.283185307179586"/>
     <tube name="CRMWireV59_3" lunit="cm" aunit="radian" rmin="0.0" rmax="0.01" z="105.85162309018975" startphi="0.0" deltaphi="6.283185307179586"/>
     <tube name="CRMWireV60_3" lunit="cm" aunit="radian" rmin="0.0" rmax="0.01" z="107.61831491390997" startphi="0.0" deltaphi="6.283185307179586"/>
     <tube name="CRMWireV61_3" lunit="cm" aunit="radian" rmin="0.0" rmax="0.01" z="109.3850067376302" startphi="0.0" deltaphi="6.283185307179586"/>
@@ -38049,4 +38047,4 @@
   <setup name="Default" version="0">
     <world ref="volWorld"/>
   </setup>
-</gdml_simple_extension>
+</gdml>
