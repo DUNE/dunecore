@@ -1,5 +1,7 @@
-<?xml version="1.0" encoding="ASCII"?>
-<gdml xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://service-spi.web.cern.ch/service-spi/app/releases/GDML/schema/gdml.xsd">
+<?xml version="1.0" encoding="UTF-8" ?>
+<gdml_simple_extension xmlns:gdml_simple_extension="http://www.example.org"
+                       xmlns:xs="http://www.w3.org/2001/XMLSchema-instance"
+                       xs:noNamespaceSchemaLocation="RefactoredGDMLSchema/SimpleExtension.xsd">
   <define>
     <rotation unit="degree" name="rBeamW3" x="0.0" y="-45.518981405851555" z="79.12656"/>
     <rotation unit="degree" name="rBeamWRev3" x="-45.0" y="7.735000236310988" z="-82.33453865392208"/>
@@ -6308,4 +6310,4 @@
   <setup name="Default" version="0">
     <world ref="volWorld"/>
   </setup>
-</gdml>
+</gdml_simple_extension>
