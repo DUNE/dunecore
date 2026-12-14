@@ -975,13 +975,8 @@ bool geo::CRPWireReadoutGeom::IsValidOpChannel(unsigned int opChannel, unsigned 
   auto const it = fOpChannelInfo.find(opChannel);
   return (it != fOpChannelInfo.end()) && (it->second.opDet < NOpDets);
 }
-// ----------------------------------------------------------------------------
-bool geo::CRPWireReadoutGeom::IsValidOpChannel(int opChannel) const {
-  if (fPDMapTool) { return fPDMapTool->isValidHardwareChannel(opChannel); }
-  return (opChannel >= 0) && IsValidOpChannel(static_cast<unsigned int>(opChannel), NOpChannels());
-}
-// ----------------------------------------------------------------------------
 
+// ----------------------------------------------------------------------------
 unsigned int geo::CRPWireReadoutGeom::NOpChannels(unsigned int NOpDets) const
 {
   if(fPDMapTool){ return fPDMapTool->NOpChannels(); }
@@ -1060,13 +1055,6 @@ unsigned int geo::CRPWireReadoutGeom::HardwareChannelFromOpChannel(unsigned int 
   return findOpChannelInfo(opChannel).hardwareChannel;
 }
 
-// ----------------------------------------------------------------------------
-
-unsigned int geo::CRPWireReadoutGeom::NOpChannels() const
-{
-  if(fPDMapTool) { return fPDMapTool->NOpChannels(); }
-  return fOpChannelInfo.size();
-}
 // ----------------------------------------------------------------------------
 geo::CRPWireReadoutGeom::OpChannelInfo_t const&
 geo::CRPWireReadoutGeom::findOpChannelInfo(unsigned int opChannel) const

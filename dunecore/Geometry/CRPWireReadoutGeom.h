@@ -627,13 +627,9 @@ class geo::CRPWireReadoutGeom: public geo::WireReadoutGeom {
 
   /// Whether `opChannel` exists and belongs to one of the first `NOpDets` detectors.
   bool IsValidOpChannel(unsigned int opChannel, unsigned int NOpDets) const override;
-  bool IsValidOpChannel(int opChannel) const;
 
   /// Number of OpChannels in the first `NOpDets` optical detectors.
   unsigned int NOpChannels(unsigned int NOpDets) const override;
- 
-  /// Total number of OpChannels
-  unsigned int NOpChannels() const;
 
   /// One past the largest OpChannel number in the first `NOpDets` optical detectors.
   unsigned int MaxOpChannel(unsigned int NOpDets) const override;
