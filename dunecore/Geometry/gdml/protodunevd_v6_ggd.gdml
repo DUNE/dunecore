@@ -1,9 +1,8 @@
 <?xml version="1.0" encoding="ASCII"?>
 <gdml xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://service-spi.web.cern.ch/service-spi/app/releases/GDML/schema/gdml.xsd">
   <define>
-    <rotation unit="degree" name="rBeamW3" x="0" y="-45.2594803759" z="82.3"/>
-    <rotation unit="degree" name="rBeamWRev3" x="-45" y="5.461141035196811" z="-84.56349837886518"/>
-    <rotation unit="degree" name="rBeamPlII3" x="-45" y="5.461141035196811" z="-84.56349837886518"/>
+    <rotation unit="degree" name="rBeamW3" x="0.0" y="-45.518981405851555" z="79.12656"/>
+    <rotation unit="degree" name="rBeamWRev3" x="-45.0" y="7.735000236310988" z="-82.33453865392208"/>
     <position unit="cm" name="posBeamPlIINi" x="0" y="0" z="0"/>
     <position unit="cm" name="posCenter" x="0" y="0" z="0"/>
     <position unit="cm" name="posBoxBarcentralI" x="0" y="3.5876" z="0"/>
@@ -4228,8 +4227,8 @@
     <position unit="cm" name="posBotTPC_6" x="-192.28" y="84.55" z="74.54999999999997"/>
     <position unit="cm" name="posTopTPC_7" x="152.28" y="252.45" z="74.54999999999997"/>
     <position unit="cm" name="posBotTPC_7" x="-192.28" y="252.45" z="74.54999999999997"/>
-    <position unit="cm" name="posBWFoPa" x="138.2565825094403" y="467.4" z="-467.4"/>
-    <position unit="cm" name="posBWStPl" x="143.73239734767606" y="507.9" z="-507.9"/>
+    <position unit="cm" name="posBWFoPa" x="152.6443534377027" y="467.4" z="-467.4"/>
+    <position unit="cm" name="posBWStPl" x="160.42395552972806" y="507.9" z="-507.9"/>
     <position unit="cm" name="posCRTPaddleSensitive_top_0" x="49.7" y="0.0" z="0.0"/>
     <position unit="cm" name="posCRTPaddleSensitive_top_1" x="35.5" y="0.0" z="0.0"/>
     <position unit="cm" name="posCRTPaddleSensitive_top_2" x="21.3" y="0.0" z="0.0"/>
@@ -4246,16 +4245,24 @@
     <position unit="cm" name="posCRTPaddleSensitive_bottom_5" x="-21.3" y="0.0" z="0.0"/>
     <position unit="cm" name="posCRTPaddleSensitive_bottom_6" x="-35.5" y="0.0" z="0.0"/>
     <position unit="cm" name="posCRTPaddleSensitive_bottom_7" x="-49.7" y="0.0" z="0.0"/>
-    <position unit="cm" name="posBeamWinFoam" x="135.322806860172" y="445.7013273265373" z="-445.7013273265373"/>
-    <position unit="cm" name="posBeamWinGlassWool" x="138.27309657693925" y="467.52214067740874" z="-467.52214067740874"/>
-    <position unit="cm" name="posBeamPipe" x="181.57573596820075" y="787.7953688918119" z="-787.7953688918119"/>
-    <position unit="cm" name="posBeamPlII" x="115.18015367729207" y="296.7230513975666" z="-296.72305139756656"/>
-    <position unit="cm" name="posBeamPlugUSCap" x="132.79753660359273" y="427.0240256987833" z="-427.0240256987833"/>
-    <position unit="cm" name="posBeamPlugDSCap" x="97.56277075099143" y="166.42207709635" z="-166.42207709634994"/>
+    <position unit="cm" name="posBeamWinFoam" x="148.46017537903043" y="445.61749629715194" z="-445.61749629715194"/>
+    <position unit="cm" name="posBeamWinGlassWool" x="152.63251255039646" y="467.3383572668331" z="-467.3383572668331"/>
+    <position unit="cm" name="posBeamPipe" x="213.87165490431704" y="786.1445424669921" z="-786.1445424669921"/>
+    <position unit="cm" name="posBeamPlII" x="119.85950887874529" y="296.7246635327471" z="-296.72466353274706"/>
+    <position unit="cm" name="posBeamPlugUSCap" x="144.88873014742623" y="427.02483176637355" z="-427.02483176637355"/>
+    <position unit="cm" name="posBeamPlugDSCap" x="94.83028761006437" y="166.42449529912074" z="-166.42449529912068"/>
+    <position unit="cm" name="boxCryoTop_BeamCutTop_pos" x="213.87165490431704" y="786.1445424669921" z="246.54454246699203"/>
+    <rotation unit="degree" name="boxCryoTop_BeamCutTop_rot" x="0" y="-134.48101859414845" z="79.12656"/>
+    <position unit="cm" name="UnitTop_BeamCutTop_volUnitTBS_3_pos" x="331.9445424669921" y="-53.87165490431702" z="246.54454246699203"/>
+    <rotation unit="degree" name="UnitTop_BeamCutTop_volUnitTBS_3_rot" x="0" y="-134.48101859414845" z="-10.873439999999995"/>
     <position unit="cm" name="posSteelSupport_Top" x="0" y="539.6" z="0"/>
     <rotation unit="degree" name="rotSteelSupport_Top" x="90" y="0" z="0"/>
     <position unit="cm" name="posSteelSupport_Bottom" x="0" y="-539.6" z="0"/>
     <rotation unit="degree" name="rotSteelSupport_Bottom" x="-90" y="0" z="0"/>
+    <position unit="cm" name="boxCryoWallSm_BeamCutUS_pos" x="213.87165490431704" y="786.1445424669921" z="-246.84454246699215"/>
+    <rotation unit="degree" name="boxCryoWallSm_BeamCutUS_rot" x="0" y="-45.518981405851555" z="79.12656"/>
+    <position unit="cm" name="UnitWallS_BeamCutUS_volUnitUSS_3_pos" x="317.24454246699213" y="53.87165490431709" z="246.84454246699215"/>
+    <rotation unit="degree" name="UnitWallS_BeamCutUS_volUnitUSS_3_rot" x="0" y="-134.48101859414845" z="10.873440000000011"/>
     <position unit="cm" name="posSteelSupport_US" x="0" y="0" z="-539.3"/>
     <position unit="cm" name="posSteelSupport_DS" x="0" y="0" z="539.3"/>
     <position unit="cm" name="posSteelSupport_LS" x="540.9" y="0" z="0"/>
@@ -4479,16 +4486,16 @@
     </material>
   </materials>
   <solids>
-    <cutTube name="BeamWindowFoam" lunit="cm" aunit="radian" rmin="0.0" rmax="12.5" z="52.0" startphi="0.0" deltaphi="6.283185307179586" lowX="-0.7103018548340403" lowY="0.0" lowZ="-0.7038972048668201" highX="0.7103018548340402" highY="0.0" highZ="0.7038972048668202"/>
-    <cutTube name="BeamWindowGlassWool" lunit="cm" aunit="radian" rmin="0.0" rmax="12.5" z="10.0" startphi="0.0" deltaphi="6.283185307179586" lowX="-0.7103018548340403" lowY="0.0" lowZ="-0.7038972048668201" highX="0.7103018548340402" highY="0.0" highZ="0.7038972048668202"/>
-    <cutTube name="BeamPipe" lunit="cm" aunit="radian" rmin="0.0" rmax="12.5" z="900.0" startphi="0.0" deltaphi="6.283185307179586" lowX="-0.7103018548340403" lowY="0.0" lowZ="-0.7038972048668201" highX="0.7103018548340402" highY="0.0" highZ="0.7038972048668202"/>
-    <cutTube name="BeamPipeVacuum" lunit="cm" aunit="radian" rmin="0.0" rmax="12.3" z="900.0" startphi="0.0" deltaphi="6.283185307179586" lowX="-0.7103018548340403" lowY="0.0" lowZ="-0.7038972048668201" highX="0.7103018548340402" highY="0.0" highZ="0.7038972048668202"/>
-    <cutTube name="BeamWindowStPlate" lunit="cm" aunit="radian" rmin="0.0" rmax="12.5" z="1.421661984570891" startphi="0.0" deltaphi="6.283185307179586" lowX="-0.7103018548340403" lowY="0.0" lowZ="-0.7038972048668201" highX="0.7103018548340402" highY="0.0" highZ="0.7038972048668202"/>
-    <cutTube name="BeamWindowFoamRem" lunit="cm" aunit="radian" rmin="0.0" rmax="12.5" z="113.6539587656713" startphi="0.0" deltaphi="6.283185307179586" lowX="-0.7103018548340403" lowY="0.0" lowZ="-0.7038972048668201" highX="0.7103018548340402" highY="0.0" highZ="0.7038972048668202"/>
-    <cutTube name="BeamWindowStSu" lunit="cm" aunit="radian" rmin="0.0" rmax="12.5" z="0.001" startphi="0.0" deltaphi="6.283185307179586" lowX="-0.7103018548340403" lowY="0.0" lowZ="-0.7038972048668201" highX="0.7103018548340402" highY="0.0" highZ="0.7038972048668202"/>
-    <cutTube name="BeamPlIIIn" lunit="cm" aunit="radian" rmin="0.0" rmax="12.7" z="369.7272814845744" startphi="0.0" deltaphi="6.283185307179586" lowX="-0.7103018548340403" lowY="0.0" lowZ="-0.7038972048668201" highX="0.7103018548340402" highY="0.0" highZ="0.7038972048668202"/>
-    <cutTube name="BeamPlIIOut" lunit="cm" aunit="radian" rmin="0.0" rmax="13.97" z="369.7272814845744" startphi="0.0" deltaphi="6.283185307179586" lowX="-0.7103018548340403" lowY="0.0" lowZ="-0.7038972048668201" highX="0.7103018548340402" highY="0.0" highZ="0.7038972048668202"/>
-    <cutTube name="BeamPlIICap" lunit="cm" aunit="radian" rmin="0.0" rmax="13.97" z="0.5" startphi="0.0" deltaphi="6.283185307179586" lowX="-0.7103018548340403" lowY="0.0" lowZ="-0.7038972048668201" highX="0.7103018548340402" highY="0.0" highZ="0.7038972048668202"/>
+    <cutTube name="BeamWindowFoam" lunit="cm" aunit="radian" rmin="0.0" rmax="12.5" z="52.0" startphi="0.0" deltaphi="6.283185307179586" lowX="-0.7134826128582035" lowY="0.0" lowZ="-0.7006729345058441" highX="0.7134826128582035" highY="0.0" highZ="0.7006729345058441"/>
+    <cutTube name="BeamWindowGlassWool" lunit="cm" aunit="radian" rmin="0.0" rmax="12.5" z="10.0" startphi="0.0" deltaphi="6.283185307179586" lowX="-0.7134826128582035" lowY="0.0" lowZ="-0.7006729345058441" highX="0.7134826128582035" highY="0.0" highZ="0.7006729345058441"/>
+    <cutTube name="BeamPipe" lunit="cm" aunit="radian" rmin="0.0" rmax="12.5" z="900.0" startphi="0.0" deltaphi="6.283185307179586" lowX="-0.7134826128582035" lowY="0.0" lowZ="-0.7006729345058441" highX="0.7134826128582035" highY="0.0" highZ="0.7006729345058441"/>
+    <cutTube name="BeamPipeVacuum" lunit="cm" aunit="radian" rmin="0.0" rmax="12.3" z="900.0" startphi="0.0" deltaphi="6.283185307179586" lowX="-0.7134826128582035" lowY="0.0" lowZ="-0.7006729345058441" highX="0.7134826128582035" highY="0.0" highZ="0.7006729345058441"/>
+    <cutTube name="BeamWindowStPlate" lunit="cm" aunit="radian" rmin="0.0" rmax="12.5" z="1.428199411812958" startphi="0.0" deltaphi="6.283185307179586" lowX="-0.7134826128582035" lowY="0.0" lowZ="-0.7006729345058441" highX="0.7134826128582035" highY="0.0" highZ="0.7006729345058441"/>
+    <cutTube name="BeamWindowFoamRem" lunit="cm" aunit="radian" rmin="0.0" rmax="12.5" z="114.17695294503665" startphi="0.0" deltaphi="6.283185307179586" lowX="-0.7134826128582035" lowY="0.0" lowZ="-0.7006729345058441" highX="0.7134826128582035" highY="0.0" highZ="0.7006729345058441"/>
+    <cutTube name="BeamWindowStSu" lunit="cm" aunit="radian" rmin="0.0" rmax="12.5" z="0.001" startphi="0.0" deltaphi="6.283185307179586" lowX="-0.7134826128582035" lowY="0.0" lowZ="-0.7006729345058441" highX="0.7134826128582035" highY="0.0" highZ="0.7006729345058441"/>
+    <cutTube name="BeamPlIIIn" lunit="cm" aunit="radian" rmin="0.0" rmax="12.7" z="371.42864692432227" startphi="0.0" deltaphi="6.283185307179586" lowX="-0.7134826128582035" lowY="0.0" lowZ="-0.7006729345058441" highX="0.7134826128582035" highY="0.0" highZ="0.7006729345058441"/>
+    <cutTube name="BeamPlIIOut" lunit="cm" aunit="radian" rmin="0.0" rmax="13.97" z="371.42864692432227" startphi="0.0" deltaphi="6.283185307179586" lowX="-0.7134826128582035" lowY="0.0" lowZ="-0.7006729345058441" highX="0.7134826128582035" highY="0.0" highZ="0.7006729345058441"/>
+    <cutTube name="BeamPlIICap" lunit="cm" aunit="radian" rmin="0.0" rmax="13.97" z="0.5" startphi="0.0" deltaphi="6.283185307179586" lowX="-0.7134826128582035" lowY="0.0" lowZ="-0.7006729345058441" highX="0.7134826128582035" highY="0.0" highZ="0.7006729345058441"/>
     <box name="boxcentralBar" lunit="cm" x="158.2" y="13.6" z="27.4"/>
     <box name="boxcentralHole" lunit="cm" x="158.2" y="6.425" z="24.96"/>
     <subtraction name="boxBarcentralI">
@@ -5803,7 +5810,7 @@
     <tube name="CRMWireV55_0" lunit="cm" aunit="radian" rmin="0.0" rmax="0.01" z="98.78485579530883" startphi="0.0" deltaphi="6.283185307179586"/>
     <tube name="CRMWireV56_0" lunit="cm" aunit="radian" rmin="0.0" rmax="0.01" z="100.55154761902902" startphi="0.0" deltaphi="6.283185307179586"/>
     <tube name="CRMWireV57_0" lunit="cm" aunit="radian" rmin="0.0" rmax="0.01" z="102.31823944274926" startphi="0.0" deltaphi="6.283185307179586"/>
-    <tube name="CRMWireV58_0" lunit="cm" aunit="radian" rmin="0.0" rmax="0.01" z="104.0849312664695" startphi="0.0" deltaphi="6.283185307179586"/>
+    <tube name="CRMWireV58_0" lunit="cm" aunit="radian" rmin="0.0" rmax="0.01" z="104.08493126646948" startphi="0.0" deltaphi="6.283185307179586"/>
     <tube name="CRMWireV59_0" lunit="cm" aunit="radian" rmin="0.0" rmax="0.01" z="105.85162309018975" startphi="0.0" deltaphi="6.283185307179586"/>
     <tube name="CRMWireV60_0" lunit="cm" aunit="radian" rmin="0.0" rmax="0.01" z="107.61831491390997" startphi="0.0" deltaphi="6.283185307179586"/>
     <tube name="CRMWireV61_0" lunit="cm" aunit="radian" rmin="0.0" rmax="0.01" z="109.3850067376302" startphi="0.0" deltaphi="6.283185307179586"/>
@@ -6092,7 +6099,7 @@
     <tube name="CRMWireU55_1" lunit="cm" aunit="radian" rmin="0.0" rmax="0.01" z="98.7848557953088" startphi="0.0" deltaphi="6.283185307179586"/>
     <tube name="CRMWireU56_1" lunit="cm" aunit="radian" rmin="0.0" rmax="0.01" z="100.55154761902902" startphi="0.0" deltaphi="6.283185307179586"/>
     <tube name="CRMWireU57_1" lunit="cm" aunit="radian" rmin="0.0" rmax="0.01" z="102.31823944274926" startphi="0.0" deltaphi="6.283185307179586"/>
-    <tube name="CRMWireU58_1" lunit="cm" aunit="radian" rmin="0.0" rmax="0.01" z="104.0849312664695" startphi="0.0" deltaphi="6.283185307179586"/>
+    <tube name="CRMWireU58_1" lunit="cm" aunit="radian" rmin="0.0" rmax="0.01" z="104.08493126646948" startphi="0.0" deltaphi="6.283185307179586"/>
     <tube name="CRMWireU59_1" lunit="cm" aunit="radian" rmin="0.0" rmax="0.01" z="105.85162309018975" startphi="0.0" deltaphi="6.283185307179586"/>
     <tube name="CRMWireU60_1" lunit="cm" aunit="radian" rmin="0.0" rmax="0.01" z="107.61831491390997" startphi="0.0" deltaphi="6.283185307179586"/>
     <tube name="CRMWireU61_1" lunit="cm" aunit="radian" rmin="0.0" rmax="0.01" z="109.3850067376302" startphi="0.0" deltaphi="6.283185307179586"/>
@@ -6667,7 +6674,7 @@
     <tube name="CRMWireU55_2" lunit="cm" aunit="radian" rmin="0.0" rmax="0.01" z="98.7848557953088" startphi="0.0" deltaphi="6.283185307179586"/>
     <tube name="CRMWireU56_2" lunit="cm" aunit="radian" rmin="0.0" rmax="0.01" z="100.55154761902902" startphi="0.0" deltaphi="6.283185307179586"/>
     <tube name="CRMWireU57_2" lunit="cm" aunit="radian" rmin="0.0" rmax="0.01" z="102.31823944274926" startphi="0.0" deltaphi="6.283185307179586"/>
-    <tube name="CRMWireU58_2" lunit="cm" aunit="radian" rmin="0.0" rmax="0.01" z="104.0849312664695" startphi="0.0" deltaphi="6.283185307179586"/>
+    <tube name="CRMWireU58_2" lunit="cm" aunit="radian" rmin="0.0" rmax="0.01" z="104.08493126646948" startphi="0.0" deltaphi="6.283185307179586"/>
     <tube name="CRMWireU59_2" lunit="cm" aunit="radian" rmin="0.0" rmax="0.01" z="105.85162309018975" startphi="0.0" deltaphi="6.283185307179586"/>
     <tube name="CRMWireU60_2" lunit="cm" aunit="radian" rmin="0.0" rmax="0.01" z="107.61831491390997" startphi="0.0" deltaphi="6.283185307179586"/>
     <tube name="CRMWireU61_2" lunit="cm" aunit="radian" rmin="0.0" rmax="0.01" z="109.3850067376302" startphi="0.0" deltaphi="6.283185307179586"/>
@@ -7528,7 +7535,7 @@
     <tube name="CRMWireV55_3" lunit="cm" aunit="radian" rmin="0.0" rmax="0.01" z="98.78485579530883" startphi="0.0" deltaphi="6.283185307179586"/>
     <tube name="CRMWireV56_3" lunit="cm" aunit="radian" rmin="0.0" rmax="0.01" z="100.55154761902902" startphi="0.0" deltaphi="6.283185307179586"/>
     <tube name="CRMWireV57_3" lunit="cm" aunit="radian" rmin="0.0" rmax="0.01" z="102.31823944274926" startphi="0.0" deltaphi="6.283185307179586"/>
-    <tube name="CRMWireV58_3" lunit="cm" aunit="radian" rmin="0.0" rmax="0.01" z="104.0849312664695" startphi="0.0" deltaphi="6.283185307179586"/>
+    <tube name="CRMWireV58_3" lunit="cm" aunit="radian" rmin="0.0" rmax="0.01" z="104.08493126646948" startphi="0.0" deltaphi="6.283185307179586"/>
     <tube name="CRMWireV59_3" lunit="cm" aunit="radian" rmin="0.0" rmax="0.01" z="105.85162309018975" startphi="0.0" deltaphi="6.283185307179586"/>
     <tube name="CRMWireV60_3" lunit="cm" aunit="radian" rmin="0.0" rmax="0.01" z="107.61831491390997" startphi="0.0" deltaphi="6.283185307179586"/>
     <tube name="CRMWireV61_3" lunit="cm" aunit="radian" rmin="0.0" rmax="0.01" z="109.3850067376302" startphi="0.0" deltaphi="6.283185307179586"/>
@@ -7887,8 +7894,8 @@
       <positionref ref="center"/>
       <rotationref ref="identity"/>
     </subtraction>
-    <cutTube name="BeamWindowFoamRemp" lunit="cm" aunit="radian" rmin="0.0" rmax="12.5" z="113.6539587656713" startphi="0.0" deltaphi="6.283185307179586" lowX="-0.7103018548340403" lowY="0.0" lowZ="-0.7038972048668201" highX="0.7103018548340402" highY="0.0" highZ="0.7038972048668202"/>
-    <cutTube name="BeamWindowStPlatep" lunit="cm" aunit="radian" rmin="0.0" rmax="12.5" z="1.421661984570891" startphi="0.0" deltaphi="6.283185307179586" lowX="-0.7103018548340403" lowY="0.0" lowZ="-0.7038972048668201" highX="0.7103018548340402" highY="0.0" highZ="0.7038972048668202"/>
+    <cutTube name="BeamWindowFoamRemp" lunit="cm" aunit="radian" rmin="0.0" rmax="12.5" z="114.17695294503665" startphi="0.0" deltaphi="6.283185307179586" lowX="-0.7134826128582035" lowY="0.0" lowZ="-0.7006729345058441" highX="0.7134826128582035" highY="0.0" highZ="0.7006729345058441"/>
+    <cutTube name="BeamWindowStPlatep" lunit="cm" aunit="radian" rmin="0.0" rmax="12.5" z="60.0" startphi="0.0" deltaphi="6.283185307179586" lowX="-0.7134826128582035" lowY="0.0" lowZ="-0.7006729345058441" highX="0.7134826128582035" highY="0.0" highZ="0.7006729345058441"/>
     <subtraction name="FoamPadding">
       <first ref="FoamPaddingNoBW"/>
       <second ref="BeamWindowFoamRemp"/>
@@ -7906,6 +7913,34 @@
     <box name="ModulescintBox_Top" lunit="cm" x="112.60000000000001" y="2.1" z="144.0"/>
     <box name="ModulescintBox_Bottom" lunit="cm" x="111.0" y="2.1" z="144.0"/>
     <box name="volDetEnclosure_shape" lunit="cm" x="7904.0" y="5033.6" z="8033.6"/>
+    <tube name="boxCryoTop_BeamCutTop_tube" lunit="cm" aunit="radian" rmin="0.0" rmax="12.5" z="900.0" startphi="0.0" deltaphi="6.283185307179586"/>
+    <subtraction name="boxCryoTop_BeamCutTop">
+      <first ref="boxCryoTop"/>
+      <second ref="boxCryoTop_BeamCutTop_tube"/>
+      <positionref ref="boxCryoTop_BeamCutTop_pos"/>
+      <rotationref ref="boxCryoTop_BeamCutTop_rot"/>
+    </subtraction>
+    <tube name="UnitTop_BeamCutTop_volUnitTBS_3_tube" lunit="cm" aunit="radian" rmin="0.0" rmax="12.5" z="900.0" startphi="0.0" deltaphi="6.283185307179586"/>
+    <subtraction name="UnitTop_BeamCutTop_volUnitTBS_3">
+      <first ref="UnitTop"/>
+      <second ref="UnitTop_BeamCutTop_volUnitTBS_3_tube"/>
+      <positionref ref="UnitTop_BeamCutTop_volUnitTBS_3_pos"/>
+      <rotationref ref="UnitTop_BeamCutTop_volUnitTBS_3_rot"/>
+    </subtraction>
+    <tube name="boxCryoWallSm_BeamCutUS_tube" lunit="cm" aunit="radian" rmin="0.0" rmax="12.5" z="900.0" startphi="0.0" deltaphi="6.283185307179586"/>
+    <subtraction name="boxCryoWallSm_BeamCutUS">
+      <first ref="boxCryoWallSm"/>
+      <second ref="boxCryoWallSm_BeamCutUS_tube"/>
+      <positionref ref="boxCryoWallSm_BeamCutUS_pos"/>
+      <rotationref ref="boxCryoWallSm_BeamCutUS_rot"/>
+    </subtraction>
+    <tube name="UnitWallS_BeamCutUS_volUnitUSS_3_tube" lunit="cm" aunit="radian" rmin="0.0" rmax="12.5" z="900.0" startphi="0.0" deltaphi="6.283185307179586"/>
+    <subtraction name="UnitWallS_BeamCutUS_volUnitUSS_3">
+      <first ref="UnitWallS"/>
+      <second ref="UnitWallS_BeamCutUS_volUnitUSS_3_tube"/>
+      <positionref ref="UnitWallS_BeamCutUS_volUnitUSS_3_pos"/>
+      <rotationref ref="UnitWallS_BeamCutUS_volUnitUSS_3_rot"/>
+    </subtraction>
     <box name="world_shape" lunit="cm" x="19904.0" y="17033.6" z="20033.6"/>
   </solids>
   <structure>
@@ -7928,6 +7963,239 @@
     <volume name="volUnitTop">
       <materialref ref="STEEL_STAINLESS_Fe7Cr2Ni"/>
       <solidref ref="UnitTop"/>
+    </volume>
+    <volume name="volUnitTop_BeamCutTop_volUnitTBS_3">
+      <materialref ref="STEEL_STAINLESS_Fe7Cr2Ni"/>
+      <solidref ref="UnitTop_BeamCutTop_volUnitTBS_3"/>
+    </volume>
+    <volume name="volSteelSupport_TB_BeamCutTop">
+      <materialref ref="Air"/>
+      <solidref ref="boxCryoTop_BeamCutTop"/>
+      <physvol>
+        <volumeref ref="volUnitCent"/>
+        <positionref ref="posUnitTBCent_0-0"/>
+        <rotationref ref="identity"/>
+      </physvol>
+      <physvol>
+        <volumeref ref="volUnitCent"/>
+        <positionref ref="posUnitTBCent_0-1"/>
+        <rotationref ref="identity"/>
+      </physvol>
+      <physvol>
+        <volumeref ref="volUnitCent"/>
+        <positionref ref="posUnitTBCent_0-2"/>
+        <rotationref ref="identity"/>
+      </physvol>
+      <physvol>
+        <volumeref ref="volUnitCent"/>
+        <positionref ref="posUnitTBCent_0-3"/>
+        <rotationref ref="identity"/>
+      </physvol>
+      <physvol>
+        <volumeref ref="volUnitCent"/>
+        <positionref ref="posUnitTBCent_0-4"/>
+        <rotationref ref="identity"/>
+      </physvol>
+      <physvol>
+        <volumeref ref="volUnitCent"/>
+        <positionref ref="posUnitTBCent_1-0"/>
+        <rotationref ref="identity"/>
+      </physvol>
+      <physvol>
+        <volumeref ref="volUnitCent"/>
+        <positionref ref="posUnitTBCent_1-1"/>
+        <rotationref ref="identity"/>
+      </physvol>
+      <physvol>
+        <volumeref ref="volUnitCent"/>
+        <positionref ref="posUnitTBCent_1-2"/>
+        <rotationref ref="identity"/>
+      </physvol>
+      <physvol>
+        <volumeref ref="volUnitCent"/>
+        <positionref ref="posUnitTBCent_1-3"/>
+        <rotationref ref="identity"/>
+      </physvol>
+      <physvol>
+        <volumeref ref="volUnitCent"/>
+        <positionref ref="posUnitTBCent_1-4"/>
+        <rotationref ref="identity"/>
+      </physvol>
+      <physvol>
+        <volumeref ref="volUnitCent"/>
+        <positionref ref="posUnitTBCent_2-0"/>
+        <rotationref ref="identity"/>
+      </physvol>
+      <physvol>
+        <volumeref ref="volUnitCent"/>
+        <positionref ref="posUnitTBCent_2-1"/>
+        <rotationref ref="identity"/>
+      </physvol>
+      <physvol>
+        <volumeref ref="volUnitCent"/>
+        <positionref ref="posUnitTBCent_2-2"/>
+        <rotationref ref="identity"/>
+      </physvol>
+      <physvol>
+        <volumeref ref="volUnitCent"/>
+        <positionref ref="posUnitTBCent_2-3"/>
+        <rotationref ref="identity"/>
+      </physvol>
+      <physvol>
+        <volumeref ref="volUnitCent"/>
+        <positionref ref="posUnitTBCent_2-4"/>
+        <rotationref ref="identity"/>
+      </physvol>
+      <physvol>
+        <volumeref ref="volUnitCent"/>
+        <positionref ref="posUnitTBCent_3-0"/>
+        <rotationref ref="identity"/>
+      </physvol>
+      <physvol>
+        <volumeref ref="volUnitCent"/>
+        <positionref ref="posUnitTBCent_3-1"/>
+        <rotationref ref="identity"/>
+      </physvol>
+      <physvol>
+        <volumeref ref="volUnitCent"/>
+        <positionref ref="posUnitTBCent_3-2"/>
+        <rotationref ref="identity"/>
+      </physvol>
+      <physvol>
+        <volumeref ref="volUnitCent"/>
+        <positionref ref="posUnitTBCent_3-3"/>
+        <rotationref ref="identity"/>
+      </physvol>
+      <physvol>
+        <volumeref ref="volUnitCent"/>
+        <positionref ref="posUnitTBCent_3-4"/>
+        <rotationref ref="identity"/>
+      </physvol>
+      <physvol>
+        <volumeref ref="volUnitCent"/>
+        <positionref ref="posUnitTBCent_4-0"/>
+        <rotationref ref="identity"/>
+      </physvol>
+      <physvol>
+        <volumeref ref="volUnitCent"/>
+        <positionref ref="posUnitTBCent_4-1"/>
+        <rotationref ref="identity"/>
+      </physvol>
+      <physvol>
+        <volumeref ref="volUnitCent"/>
+        <positionref ref="posUnitTBCent_4-2"/>
+        <rotationref ref="identity"/>
+      </physvol>
+      <physvol>
+        <volumeref ref="volUnitCent"/>
+        <positionref ref="posUnitTBCent_4-3"/>
+        <rotationref ref="identity"/>
+      </physvol>
+      <physvol>
+        <volumeref ref="volUnitCent"/>
+        <positionref ref="posUnitTBCent_4-4"/>
+        <rotationref ref="identity"/>
+      </physvol>
+      <physvol>
+        <volumeref ref="volUnitTop"/>
+        <positionref ref="posUnitTBE_0"/>
+        <rotationref ref="identity"/>
+      </physvol>
+      <physvol>
+        <volumeref ref="volUnitTop"/>
+        <positionref ref="posUnitTBS_0"/>
+        <rotationref ref="rotUnitTBS_0"/>
+      </physvol>
+      <physvol>
+        <volumeref ref="volUnitTop"/>
+        <positionref ref="posUnitTBW_0"/>
+        <rotationref ref="rotUnitTBW_0"/>
+      </physvol>
+      <physvol>
+        <volumeref ref="volUnitTop"/>
+        <positionref ref="posUnitTBN_0"/>
+        <rotationref ref="rotUnitTBN_0"/>
+      </physvol>
+      <physvol>
+        <volumeref ref="volUnitTop"/>
+        <positionref ref="posUnitTBE_1"/>
+        <rotationref ref="identity"/>
+      </physvol>
+      <physvol>
+        <volumeref ref="volUnitTop"/>
+        <positionref ref="posUnitTBS_1"/>
+        <rotationref ref="rotUnitTBS_1"/>
+      </physvol>
+      <physvol>
+        <volumeref ref="volUnitTop"/>
+        <positionref ref="posUnitTBW_1"/>
+        <rotationref ref="rotUnitTBW_1"/>
+      </physvol>
+      <physvol>
+        <volumeref ref="volUnitTop"/>
+        <positionref ref="posUnitTBN_1"/>
+        <rotationref ref="rotUnitTBN_1"/>
+      </physvol>
+      <physvol>
+        <volumeref ref="volUnitTop"/>
+        <positionref ref="posUnitTBE_2"/>
+        <rotationref ref="identity"/>
+      </physvol>
+      <physvol>
+        <volumeref ref="volUnitTop"/>
+        <positionref ref="posUnitTBS_2"/>
+        <rotationref ref="rotUnitTBS_2"/>
+      </physvol>
+      <physvol>
+        <volumeref ref="volUnitTop"/>
+        <positionref ref="posUnitTBW_2"/>
+        <rotationref ref="rotUnitTBW_2"/>
+      </physvol>
+      <physvol>
+        <volumeref ref="volUnitTop"/>
+        <positionref ref="posUnitTBN_2"/>
+        <rotationref ref="rotUnitTBN_2"/>
+      </physvol>
+      <physvol>
+        <volumeref ref="volUnitTop"/>
+        <positionref ref="posUnitTBE_3"/>
+        <rotationref ref="identity"/>
+      </physvol>
+      <physvol>
+        <volumeref ref="volUnitTop_BeamCutTop_volUnitTBS_3"/>
+        <positionref ref="posUnitTBS_3"/>
+        <rotationref ref="rotUnitTBS_3"/>
+      </physvol>
+      <physvol>
+        <volumeref ref="volUnitTop"/>
+        <positionref ref="posUnitTBW_3"/>
+        <rotationref ref="rotUnitTBW_3"/>
+      </physvol>
+      <physvol>
+        <volumeref ref="volUnitTop"/>
+        <positionref ref="posUnitTBN_3"/>
+        <rotationref ref="rotUnitTBN_3"/>
+      </physvol>
+      <physvol>
+        <volumeref ref="volUnitTop"/>
+        <positionref ref="posUnitTBE_4"/>
+        <rotationref ref="identity"/>
+      </physvol>
+      <physvol>
+        <volumeref ref="volUnitTop"/>
+        <positionref ref="posUnitTBS_4"/>
+        <rotationref ref="rotUnitTBS_4"/>
+      </physvol>
+      <physvol>
+        <volumeref ref="volUnitTop"/>
+        <positionref ref="posUnitTBW_4"/>
+        <rotationref ref="rotUnitTBW_4"/>
+      </physvol>
+      <physvol>
+        <volumeref ref="volUnitTop"/>
+        <positionref ref="posUnitTBN_4"/>
+        <rotationref ref="rotUnitTBN_4"/>
+      </physvol>
     </volume>
     <volume name="volSteelSupport_TB">
       <materialref ref="Air"/>
@@ -8161,6 +8429,239 @@
     <volume name="volUnitWallS">
       <materialref ref="STEEL_STAINLESS_Fe7Cr2Ni"/>
       <solidref ref="UnitWallS"/>
+    </volume>
+    <volume name="volUnitWallS_BeamCutUS_volUnitUSS_3">
+      <materialref ref="STEEL_STAINLESS_Fe7Cr2Ni"/>
+      <solidref ref="UnitWallS_BeamCutUS_volUnitUSS_3"/>
+    </volume>
+    <volume name="volSteelSupport_US_BeamCutUS">
+      <materialref ref="Air"/>
+      <solidref ref="boxCryoWallSm_BeamCutUS"/>
+      <physvol>
+        <volumeref ref="volUnitCent"/>
+        <positionref ref="posUnitUSCent_0-0"/>
+        <rotationref ref="rPlus180AboutY"/>
+      </physvol>
+      <physvol>
+        <volumeref ref="volUnitCent"/>
+        <positionref ref="posUnitUSCent_0-1"/>
+        <rotationref ref="rPlus180AboutY"/>
+      </physvol>
+      <physvol>
+        <volumeref ref="volUnitCent"/>
+        <positionref ref="posUnitUSCent_0-2"/>
+        <rotationref ref="rPlus180AboutY"/>
+      </physvol>
+      <physvol>
+        <volumeref ref="volUnitCent"/>
+        <positionref ref="posUnitUSCent_0-3"/>
+        <rotationref ref="rPlus180AboutY"/>
+      </physvol>
+      <physvol>
+        <volumeref ref="volUnitCent"/>
+        <positionref ref="posUnitUSCent_0-4"/>
+        <rotationref ref="rPlus180AboutY"/>
+      </physvol>
+      <physvol>
+        <volumeref ref="volUnitCent"/>
+        <positionref ref="posUnitUSCent_1-0"/>
+        <rotationref ref="rPlus180AboutY"/>
+      </physvol>
+      <physvol>
+        <volumeref ref="volUnitCent"/>
+        <positionref ref="posUnitUSCent_1-1"/>
+        <rotationref ref="rPlus180AboutY"/>
+      </physvol>
+      <physvol>
+        <volumeref ref="volUnitCent"/>
+        <positionref ref="posUnitUSCent_1-2"/>
+        <rotationref ref="rPlus180AboutY"/>
+      </physvol>
+      <physvol>
+        <volumeref ref="volUnitCent"/>
+        <positionref ref="posUnitUSCent_1-3"/>
+        <rotationref ref="rPlus180AboutY"/>
+      </physvol>
+      <physvol>
+        <volumeref ref="volUnitCent"/>
+        <positionref ref="posUnitUSCent_1-4"/>
+        <rotationref ref="rPlus180AboutY"/>
+      </physvol>
+      <physvol>
+        <volumeref ref="volUnitCent"/>
+        <positionref ref="posUnitUSCent_2-0"/>
+        <rotationref ref="rPlus180AboutY"/>
+      </physvol>
+      <physvol>
+        <volumeref ref="volUnitCent"/>
+        <positionref ref="posUnitUSCent_2-1"/>
+        <rotationref ref="rPlus180AboutY"/>
+      </physvol>
+      <physvol>
+        <volumeref ref="volUnitCent"/>
+        <positionref ref="posUnitUSCent_2-2"/>
+        <rotationref ref="rPlus180AboutY"/>
+      </physvol>
+      <physvol>
+        <volumeref ref="volUnitCent"/>
+        <positionref ref="posUnitUSCent_2-3"/>
+        <rotationref ref="rPlus180AboutY"/>
+      </physvol>
+      <physvol>
+        <volumeref ref="volUnitCent"/>
+        <positionref ref="posUnitUSCent_2-4"/>
+        <rotationref ref="rPlus180AboutY"/>
+      </physvol>
+      <physvol>
+        <volumeref ref="volUnitCent"/>
+        <positionref ref="posUnitUSCent_3-0"/>
+        <rotationref ref="rPlus180AboutY"/>
+      </physvol>
+      <physvol>
+        <volumeref ref="volUnitCent"/>
+        <positionref ref="posUnitUSCent_3-1"/>
+        <rotationref ref="rPlus180AboutY"/>
+      </physvol>
+      <physvol>
+        <volumeref ref="volUnitCent"/>
+        <positionref ref="posUnitUSCent_3-2"/>
+        <rotationref ref="rPlus180AboutY"/>
+      </physvol>
+      <physvol>
+        <volumeref ref="volUnitCent"/>
+        <positionref ref="posUnitUSCent_3-3"/>
+        <rotationref ref="rPlus180AboutY"/>
+      </physvol>
+      <physvol>
+        <volumeref ref="volUnitCent"/>
+        <positionref ref="posUnitUSCent_3-4"/>
+        <rotationref ref="rPlus180AboutY"/>
+      </physvol>
+      <physvol>
+        <volumeref ref="volUnitCent"/>
+        <positionref ref="posUnitUSCent_4-0"/>
+        <rotationref ref="rPlus180AboutY"/>
+      </physvol>
+      <physvol>
+        <volumeref ref="volUnitCent"/>
+        <positionref ref="posUnitUSCent_4-1"/>
+        <rotationref ref="rPlus180AboutY"/>
+      </physvol>
+      <physvol>
+        <volumeref ref="volUnitCent"/>
+        <positionref ref="posUnitUSCent_4-2"/>
+        <rotationref ref="rPlus180AboutY"/>
+      </physvol>
+      <physvol>
+        <volumeref ref="volUnitCent"/>
+        <positionref ref="posUnitUSCent_4-3"/>
+        <rotationref ref="rPlus180AboutY"/>
+      </physvol>
+      <physvol>
+        <volumeref ref="volUnitCent"/>
+        <positionref ref="posUnitUSCent_4-4"/>
+        <rotationref ref="rPlus180AboutY"/>
+      </physvol>
+      <physvol>
+        <volumeref ref="volUnitTop"/>
+        <positionref ref="posUnitUSE_0"/>
+        <rotationref ref="rPlus180AboutX"/>
+      </physvol>
+      <physvol>
+        <volumeref ref="volUnitWallS"/>
+        <positionref ref="posUnitUSS_0"/>
+        <rotationref ref="rotUnitUSS_0"/>
+      </physvol>
+      <physvol>
+        <volumeref ref="volUnitTop"/>
+        <positionref ref="posUnitUSW_0"/>
+        <rotationref ref="rotUnitUSW_0"/>
+      </physvol>
+      <physvol>
+        <volumeref ref="volUnitWallS"/>
+        <positionref ref="posUnitUSN_0"/>
+        <rotationref ref="rotUnitUSN_0"/>
+      </physvol>
+      <physvol>
+        <volumeref ref="volUnitTop"/>
+        <positionref ref="posUnitUSE_1"/>
+        <rotationref ref="rPlus180AboutX"/>
+      </physvol>
+      <physvol>
+        <volumeref ref="volUnitWallS"/>
+        <positionref ref="posUnitUSS_1"/>
+        <rotationref ref="rotUnitUSS_1"/>
+      </physvol>
+      <physvol>
+        <volumeref ref="volUnitTop"/>
+        <positionref ref="posUnitUSW_1"/>
+        <rotationref ref="rotUnitUSW_1"/>
+      </physvol>
+      <physvol>
+        <volumeref ref="volUnitWallS"/>
+        <positionref ref="posUnitUSN_1"/>
+        <rotationref ref="rotUnitUSN_1"/>
+      </physvol>
+      <physvol>
+        <volumeref ref="volUnitTop"/>
+        <positionref ref="posUnitUSE_2"/>
+        <rotationref ref="rPlus180AboutX"/>
+      </physvol>
+      <physvol>
+        <volumeref ref="volUnitWallS"/>
+        <positionref ref="posUnitUSS_2"/>
+        <rotationref ref="rotUnitUSS_2"/>
+      </physvol>
+      <physvol>
+        <volumeref ref="volUnitTop"/>
+        <positionref ref="posUnitUSW_2"/>
+        <rotationref ref="rotUnitUSW_2"/>
+      </physvol>
+      <physvol>
+        <volumeref ref="volUnitWallS"/>
+        <positionref ref="posUnitUSN_2"/>
+        <rotationref ref="rotUnitUSN_2"/>
+      </physvol>
+      <physvol>
+        <volumeref ref="volUnitTop"/>
+        <positionref ref="posUnitUSE_3"/>
+        <rotationref ref="rPlus180AboutX"/>
+      </physvol>
+      <physvol>
+        <volumeref ref="volUnitWallS_BeamCutUS_volUnitUSS_3"/>
+        <positionref ref="posUnitUSS_3"/>
+        <rotationref ref="rotUnitUSS_3"/>
+      </physvol>
+      <physvol>
+        <volumeref ref="volUnitTop"/>
+        <positionref ref="posUnitUSW_3"/>
+        <rotationref ref="rotUnitUSW_3"/>
+      </physvol>
+      <physvol>
+        <volumeref ref="volUnitWallS"/>
+        <positionref ref="posUnitUSN_3"/>
+        <rotationref ref="rotUnitUSN_3"/>
+      </physvol>
+      <physvol>
+        <volumeref ref="volUnitTop"/>
+        <positionref ref="posUnitUSE_4"/>
+        <rotationref ref="rPlus180AboutX"/>
+      </physvol>
+      <physvol>
+        <volumeref ref="volUnitWallS"/>
+        <positionref ref="posUnitUSS_4"/>
+        <rotationref ref="rotUnitUSS_4"/>
+      </physvol>
+      <physvol>
+        <volumeref ref="volUnitTop"/>
+        <positionref ref="posUnitUSW_4"/>
+        <rotationref ref="rotUnitUSW_4"/>
+      </physvol>
+      <physvol>
+        <volumeref ref="volUnitWallS"/>
+        <positionref ref="posUnitUSN_4"/>
+        <rotationref ref="rotUnitUSN_4"/>
+      </physvol>
     </volume>
     <volume name="volSteelSupport_US">
       <materialref ref="Air"/>
@@ -37979,7 +38480,7 @@
         <rotationref ref="rBeamWRev3"/>
       </physvol>
       <physvol>
-        <volumeref ref="volSteelSupport_TB"/>
+        <volumeref ref="volSteelSupport_TB_BeamCutTop"/>
         <positionref ref="posSteelSupport_Top"/>
         <rotationref ref="rotSteelSupport_Top"/>
       </physvol>
@@ -37989,7 +38490,7 @@
         <rotationref ref="rotSteelSupport_Bottom"/>
       </physvol>
       <physvol>
-        <volumeref ref="volSteelSupport_US"/>
+        <volumeref ref="volSteelSupport_US_BeamCutUS"/>
         <positionref ref="posSteelSupport_US"/>
         <rotationref ref="identity"/>
       </physvol>
