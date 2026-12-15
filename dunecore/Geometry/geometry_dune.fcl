@@ -606,6 +606,19 @@ protodunevd_v5_auxdet_geo: @local::standard_auxdet_sorter
 protodunevd_v5_auxdet_geo.Name: @local::protodunevd_v5_geo.Name
 protodunevd_v5_auxdet_geo.GDML: @local::protodunevd_v5_geo.GDML
 
+# protoDUNE VD generated with GGD + beam adjustement by hand
+protodunevd_v6_geo: @local::protodunedphase_geo
+protodunevd_v6_geo.Name: "protodunevd_v6"
+protodunevd_v6_geo.GDML: "protodunevd_v6_ggd.gdml" #nowires.gdml
+protodunevd_v6_geo.ROOT: "protodunevd_v6_ggd.gdml"
+protodunevd_v6_geo.SortingParameters: {
+  tool_type: GeoObjectSorterCRU60D
+  SortTPCPDVD: true
+}
+
+protodunevd_v6_auxdet_geo: @local::standard_auxdet_sorter
+protodunevd_v6_auxdet_geo.Name: @local::protodunevd_v6_geo.Name
+protodunevd_v6_auxdet_geo.GDML: @local::protodunevd_v6_geo.GDML
 
 # protoDUNE VD with driftY
 protodunevd_v1_geo_driftY: @local::dune10kt_base_geo
