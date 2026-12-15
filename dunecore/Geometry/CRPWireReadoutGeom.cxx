@@ -991,10 +991,16 @@ unsigned int geo::CRPWireReadoutGeom::NOpChannels(unsigned int NOpDets) const
 // ----------------------------------------------------------------------------
 unsigned int geo::CRPWireReadoutGeom::MaxOpChannel(unsigned int NOpDets) const
 {
-  if(fPDMapTool){ return fPDMapTool->NOpChannels(); }
+  unsigned int endOpChannel = 0;
+  // Default to PDMapTool if present
+  if (fPDMapTool) {
+    for (unsigned int opDet = 0; opDet < NOpDets; ++opDet)
+      for (unsigned int const opChannel : fPDMapTool->HardwareChannelPerOpDet(opDet))
+        endOpChannel = std::max(endOpChannel, opChannel + 1);
+    return endOpChannel; 
+  }
   // One past the largest OpChannel number of the first NOpDets optical detectors.
   // OpChannel numbers are not contiguous, so this is larger than NOpChannels().
-  unsigned int endOpChannel = 0;
   for (auto const& [opDet, opChannels] : fOpDetToOpChannels) {
     if (opDet >= NOpDets) break; // std::map is sorted by OpDet number
     for (unsigned int const opChannel : opChannels)
