@@ -413,8 +413,8 @@ dunevd10kt_v8_ggd_geo.SortingParameters: {
   SortTPCPDVD: false
 }
 
-dunevd10kt_geo : @local::dunevd10kt_v8_ggd_geo
-dunevd10kt_auxdet_geo: @local::dunevd10kt_v8_ggd_auxdet_geo
+dunevd10kt_geo : @local::dunevd10kt_v7_ggd_geo
+dunevd10kt_auxdet_geo: @local::dunevd10kt_v7_ggd_auxdet_geo
 
 
 dunedphase10kt_workspace_geo:        @local::dunedphase10kt_geo
