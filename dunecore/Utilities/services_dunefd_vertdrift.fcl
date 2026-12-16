@@ -17,6 +17,7 @@ AuxDetGeometry: @local::dunevd10kt_auxdet_geo
     PhotonBackTrackerService:  @local::dunefdvd_photonbacktrackerservice
     LArPropertiesService:      @local::dunefdvd_properties
     WireReadout:               @local::dunevd10kt_wire_readout
+    WireSchemaService:         @local::dune10ktvd_wire_schema_service 
 }
 
 dunefdvd_simulation_services: {
@@ -32,6 +33,7 @@ AuxDetGeometry: @local::dunevd10kt_auxdet_geo
     LArG4Parameters:           @local::dunefdvd_largeantparameters
     LArG4Detector:             @local::dunevd10kt_larg4detector
     WireReadout:               @local::dunevd10kt_wire_readout
+    WireSchemaService:         @local::dune10ktvd_wire_schema_service 
 }
 
 dunefdvd_reco_services: {
@@ -43,6 +45,7 @@ AuxDetGeometry: @local::dunevd10kt_auxdet_geo
     PhotonBackTrackerService:  @local::dunefdvd_photonbacktrackerservice
     LArPropertiesService:      @local::dunefdvd_properties
     WireReadout:               @local::dunevd10kt_wire_readout
+    WireSchemaService:         @local::dune10ktvd_wire_schema_service 
 }
 
 END_PROLOG
