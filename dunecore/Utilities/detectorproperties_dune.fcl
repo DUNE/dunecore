@@ -19,10 +19,10 @@ dunefd_detproperties.IncludeInterPlanePitchInXTickOffsets:   false
 dunefdvd_detproperties:                                      @local::standard_detproperties
 dunefdvd_detproperties.Temperature:                          87
 dunefdvd_detproperties.Electronlifetime:                     10.4e3
-dunefdvd_detproperties.Efield:                               [0.5, 1.0, 1.0]  #(placeholder values)
+dunefdvd_detproperties.Efield:                               [0.450, 3.125, 0.5, 3.125] #Bulk field value should be 450V/cm, interplane values copied from PDVD
 dunefdvd_detproperties.ElectronsToADC:                       6.8906513e-3 # 1fC = 43.008 ADC counts for DUNE fd
-dunefdvd_detproperties.NumberTimeSamples:                    8500         # drift length/drift velocity*sampling rate = (650.0 cm)/(0.16 cm/us)*(2 MHz)
-dunefdvd_detproperties.ReadOutWindowSize:                    8500         # as per proposal
+dunefdvd_detproperties.NumberTimeSamples:                    9000         # drift length/drift velocity*sampling rate = (650.0 cm)/(0.1526 cm/us)*(2 MHz)
+dunefdvd_detproperties.ReadOutWindowSize:                    9000         # One frame is 8522 @ 450V/cm.  Adding on a buffer by rounding up to the nearest 500
 dunefdvd_detproperties.TimeOffsetU:                          0.
 dunefdvd_detproperties.TimeOffsetV:                          0.
 dunefdvd_detproperties.TimeOffsetX:                          0.

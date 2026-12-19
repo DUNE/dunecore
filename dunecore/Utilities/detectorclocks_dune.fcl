@@ -17,7 +17,7 @@ dunefd_detectorclocks.DefaultBeamTime:      0.  # Default beam time [us].
 
 # Vertical drift FD
 dunefdvd_detectorclocks: @local::dunefd_detectorclocks
-dunefdvd_detectorclocks.FramePeriod:       4250.  # Frame period [us]
+dunefdvd_detectorclocks.FramePeriod:       4500.  # Frame period [us] Set for 9000 tick window at 0.5us/tick
 
 dunefddphase_detectorclocks: @local::dunefd_detectorclocks
 # dunefddphase_detectorclocks.TrigModuleName:      ""
