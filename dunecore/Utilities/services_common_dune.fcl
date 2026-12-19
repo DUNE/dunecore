@@ -33,3 +33,4 @@
 #include "time_memory_tracker_dune.fcl"
 #include "crp_dune.fcl"
 #include "larg4services_dune.fcl"
+#include "wirecell_services_dune.fcl"
